@@ -23,6 +23,6 @@
 ### 📊 GitHub Stats
 Ren-Junior-Dev.
 ### 📫 ទំនាក់ទំនង (Connect with Me)
-- **Portfolio:** [Link ទៅកាន់ Vercel Portfolio របស់អ្នក]
+- **Portfolio:** (https://my-portfolio-fullstack-indol.vercel.app/)
 - **Email:** phatrenn@gmail.com
 - **Facebook Page:** Ren Uchiha
